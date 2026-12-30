@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MindAI - Your AI Assistant</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080b16;color:white;
+ font-family:Arial,sans-serif;
+ min-height:100vh;text-align:center;
+ padding:25px 18px;
+}
+.logo{font-size:32px;font-weight:bold;margin-top:55px}
+.logo span{color:#9b7aff}
+.tag{color:#aaa;margin:12px}
+h1{font-size:32px;margin-top:65px}
+p{color:#aaa;line-height:1.6}
+textarea{
+ width:100%;max-width:550px;height:140px;
+ background:#151b2b;color:white;
+ border:1px solid #343b50;border-radius:14px;
+ padding:17px;font-size:16px;outline:none;
+}
+button{
+ background:#8965ff;color:white;border:0;
+ padding:15px 30px;border-radius:12px;
+ font-size:16px;font-weight:bold;margin-top:15px;
+}
+#answer{
+ max-width:550px;margin:25px auto;
+ padding:20px;border-radius:12px;
+ background:#151b2b;min-height:60px;
+}
+footer{margin-top:70px;color:#666;font-size:12px}
+</style>
+</head>
+<body>
+<div class="logo">Mind<span>AI.</span></div>
+<div class="tag">A smarter way to explore ideas.</div>
+
+<h1>What can I help you with?</h1>
+<p>Ask a question. Explore an idea. Learn something new.</p>
+
+<textarea id="question" placeholder="Type your question here..."></textarea>
+<br>
+<button onclick="askAI()">Ask MindAI →</button>
+
+<div id="answer">Your response will appear here.</div>
+
+<footer>MindAI © 2026 | Built for curious minds.</footer>
+
+<script>
+function askAI(){
+ const q=document.getElementById("question").value.trim();
+ const a=document.getElementById("answer");
+ if(!q){
+  a.innerText="Please enter a question first.";
+  return;
+ }
+ a.innerText="Your question: "+q+
+ "\n\nMindAI is being prepared for AI integration!";
+}
+</script>
+</body>
+</html>
